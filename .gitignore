@@ -1,0 +1,43 @@
+-- Secrets ---
+
+Ignore the file containing our API keys
+
+.env
+
+--- Databases ---
+
+Ignore the SQLite database
+
+*.db
+*.db-journal
+
+Ignore the vector database folder
+
+chroma_db/
+
+--- Python Cache ---
+
+pycache/
+*.pyc
+*.pyo
+
+--- Environment Folders ---
+
+Ignore virtual environments
+
+venv/
+.venv/
+env/
+
+If your conda env is local (unlikely, but good to have)
+
+rag/
+
+--- IDE / OS Files ---
+
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
